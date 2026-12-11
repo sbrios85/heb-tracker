@@ -362,7 +362,18 @@
       "severity": "info",
       "detected_at": "2026-11-02T14:06:49.850029Z",
       "resolved": false
+    },
+    {
+      "id": "5578031",
+      "productName": "H-E-B Mi Tienda Manzana Refresco Soda 6 pk Cans",
+      "type": "out_of_stock",
+      "message": "Out of stock (OUT_OF_STOCK)",
+      "old": "IN_STOCK",
+      "new": "OUT_OF_STOCK",
+      "severity": "critical",
+      "detected_at": "2026-12-11T22:37:22.731453Z",
+      "resolved": false
     }
   ],
-  "last_refresh": "2026-12-10T21:35:01.158868Z"
+  "last_refresh": "2026-12-11T22:37:26.208071Z"
 }
