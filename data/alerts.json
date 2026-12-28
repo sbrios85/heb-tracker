@@ -384,7 +384,18 @@
       "severity": "info",
       "detected_at": "2026-12-12T21:13:09.581725Z",
       "resolved": false
+    },
+    {
+      "id": "5578026",
+      "productName": "H-E-B Mi Tienda Mango Refresco Soda 6 pk Cans",
+      "type": "out_of_stock",
+      "message": "Out of stock (OUT_OF_STOCK)",
+      "old": "IN_STOCK",
+      "new": "OUT_OF_STOCK",
+      "severity": "critical",
+      "detected_at": "2026-12-28T15:02:01.839164Z",
+      "resolved": false
     }
   ],
-  "last_refresh": "2026-12-27T12:18:52.090107Z"
+  "last_refresh": "2026-12-28T15:02:06.949520Z"
 }
